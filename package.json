@@ -1,0 +1,19 @@
+{
+  "name": "sodium-flame-sim",
+  "version": "1.0.0",
+  "description": "Sodium estimation by flame photometry - interactive simulation web app (CM211IA PBL)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test \"test/*.test.js\"",
+    "build:single": "node scripts/build-single.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "license": "MIT"
+}
